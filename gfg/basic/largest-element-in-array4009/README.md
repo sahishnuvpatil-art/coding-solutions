@@ -26,26 +26,21 @@ Output: 10
 Explanation: There is only one element which is the largest.
 ```
 
-**Constraints:
-**1 <= arr.size()<= 106
-0 <= arr[i] <= 106
-
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-08T14:06:44.602Z  
+**Submitted:** 2026-12-09T04:20:10.964Z  
 
 ```java
 class Solution {
     public static int largest(int[] arr) {
+        int agrim=arr.length;
         int max=arr[0];
-      for(int i=0;i<arr.length;i++){
-          if(arr[i]>max){
-              max=arr[i];
-          }
-      }
+        for(int i=0;i<agrim;i++){
+             max=Math.max(max,arr[i]);
+        }
         return max;
     }
 }

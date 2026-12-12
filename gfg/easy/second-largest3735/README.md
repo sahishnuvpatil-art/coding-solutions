@@ -4,9 +4,9 @@
 
 ## Problem
 
-Given an array of positive integers  **arr[]**, return the second largest element from the array. If the second largest element doesn't exist then return  **-1.** 
+Given an array of positive integers  **arr[]**, return the second largest element from the array. If the second largest element doesn't exist then return -1 **.** 
 
-Note: The second largest element should not be equal to the largest element.
+ **Note:**  The second largest element should not be equal to the largest element.
 
  **Examples:** 
 
@@ -28,39 +28,33 @@ Output: -1
 Explanation: The largest element of the array is 10 and the second largest element does not exist.
 ```
 
- **Constraints:** 
-2 ≤ arr.size() ≤ 105
-1 ≤ arr[i] ≤ 105
-
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-05T07:00:25.596Z  
+**Submitted:** 2026-12-12T04:50:10.773Z  
 
 ```java
 class Solution {
     public int getSecondLargest(int[] arr) {
-        int lar = Integer.MIN_VALUE;
-        int second = Integer.MIN_VALUE;
-
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] > lar) {
+       int n=arr.length;
+       if (n < 2) return -1;
+       int lar=arr[0];
+       int slar=Integer.MIN_VALUE;
+       for(int i=1;i<n;i++){
+           if(arr[i]>lar){
+               slar=lar;
+               lar=arr[i];
+           }
                
-                second = lar;
-                lar = arr[i];
-            } else if (arr[i] > second && arr[i] < lar) {
-               
-                second = arr[i];
-            }
-        }
-
-        if (second == Integer.MIN_VALUE) return -1;
-        return second;
+           else if(arr[i]<lar && arr[i]>slar)slar=arr[i];
+       }
+       
+       return (slar == Integer.MIN_VALUE) ? -1 : slar;
+        
     }
 }
-
 ```
 
 ---

@@ -1,20 +1,19 @@
 class Solution {
     public int getSecondLargest(int[] arr) {
-        int lar = Integer.MIN_VALUE;
-        int second = Integer.MIN_VALUE;
-
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] > lar) {
+       int n=arr.length;
+       if (n < 2) return -1;
+       int lar=arr[0];
+       int slar=Integer.MIN_VALUE;
+       for(int i=1;i<n;i++){
+           if(arr[i]>lar){
+               slar=lar;
+               lar=arr[i];
+           }
                
-                second = lar;
-                lar = arr[i];
-            } else if (arr[i] > second && arr[i] < lar) {
-               
-                second = arr[i];
-            }
-        }
-
-        if (second == Integer.MIN_VALUE) return -1;
-        return second;
+           else if(arr[i]<lar && arr[i]>slar)slar=arr[i];
+       }
+       
+       return (slar == Integer.MIN_VALUE) ? -1 : slar;
+        
     }
 }

@@ -4,10 +4,12 @@
 
 ## Problem
 
-Given two integers `num1` and `num2`, return  *the  **sum**  of the two integers*.
+Given two integers `num1` and `num2`, return *the **sum** of the two integers*.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -30,20 +32,19 @@ Explanation: num1 + num2 = -6, so -6 is returned.
 
  **Constraints:** 
 
-- -100 <= num1, num2 <= 100
+- `-100 <= num1, num2 <= 100`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.2 MB (beats 73.38%)  
-**Submitted:** 2026-09-08T07:44:47.383Z  
+**Runtime:** 1 ms (beats 9.74%)  
+**Memory:** 42.3 MB (beats 6.63%)  
+**Submitted:** 2027-01-01T08:11:11.673Z  
 
 ```java
 class Solution {
     public int sum(int num1, int num2) {
-       int sum=num1+num2;
-       return sum; 
+        return num1+num2;
     }
 }
 ```

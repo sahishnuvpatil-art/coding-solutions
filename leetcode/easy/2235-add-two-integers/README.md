@@ -37,15 +37,16 @@ Explanation: num1 + num2 = -6, so -6 is returned.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 9.74%)  
-**Memory:** 42.1 MB (beats 6.63%)  
-**Submitted:** 2027-01-01T08:23:26.112Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 42.2 MB (beats 6.63%)  
+**Submitted:** 2027-01-01T08:23:56.622Z  
 
 ```java
+
 class Solution {
     public int sum(int num1, int num2) {
-        int sum=num1+num2;
-        return sum;
+       int sum=num1+num2;
+       return sum;
     }
 }
 ```
